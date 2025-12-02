@@ -1,0 +1,8 @@
+pymysql
+typing
+sanic
+websockets
+aiomysql
+sqlalchemy
+httpx
+requests
